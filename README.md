@@ -2,7 +2,7 @@
 
 ## Overview
 
-This program builds machine learning models to predict the number of secondary structure elements (alpha-helices, beta-sheets, and coil regions) in a protein. It predicts the count of individual structural elements per protein using features derived from the protein sequence and experimental structure.
+This program builds machine learning models to predict the number of secondary structure elements (alpha-helices, beta-sheets, and coil regions) in a protein. It predicts the count of individual structural elements per protein using features derived from the protein sequence and experimental structure. This project was for a statistical project for Statistical Computing for Machine Learning and Artificial Intelligence (STAT 421) at VCU for Spring 2026. 
 
 ## Dataset Source
 
